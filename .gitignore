@@ -1,0 +1,21 @@
+# STM32CubeIDE build
+build/
+Debug/
+Release/
+.settings/
+.cproject
+.project
+
+# Misc
+*.tmp
+*.bak
+*.orig
+*.swp
+*~
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
